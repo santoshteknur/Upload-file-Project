@@ -1,0 +1,16 @@
+# Bundled frontend libraries and restored dependencies
+**/wwwroot/lib/bootstrap/** linguist-vendored
+**/wwwroot/lib/jquery/** linguist-vendored
+**/wwwroot/lib/jquery-validation/** linguist-vendored
+**/wwwroot/lib/jquery-validation-unobtrusive/** linguist-vendored
+**/Scripts/jquery-*.js linguist-vendored
+**/Scripts/jquery.validate*.js linguist-vendored
+**/Scripts/bootstrap*.js linguist-vendored
+**/Content/bootstrap*.css linguist-vendored
+**/Scripts/modernizr-*.js linguist-vendored
+**/packages/** linguist-vendored
+
+# Local build and IDE outputs
+**/obj/** linguist-generated
+**/bin/** linguist-generated
+**/.vs/** linguist-generated
